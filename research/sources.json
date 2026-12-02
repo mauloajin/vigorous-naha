@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 5,
+    "cid": "4266933397608007394",
+    "name": "Bartender’s cafe Vigorous（バーテンダーズ カフェ ヴィゴラス）",
+    "address": "〒900-0013 沖縄県那覇市牧志１丁目２０−１３ So牧志ビル 2F",
+    "phone": "098-917-4987",
+    "hours": "火〜木17:00〜翌1:00／金17:00〜翌3:00／土15:00〜翌2:00",
+    "closed": "日曜日・月曜日"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=4266933397608007394",
+    "https://www.vigorous.okinawa/shop-vigorous.php",
+    "https://www.vigorous.okinawa/menu-vigorous.php",
+    "https://tabelog.com/okinawa/A4701/A470101/47013813/dtlmap/",
+    "https://www.instagram.com/bartenders_cafe_vigorous/"
+  ],
+  "photoSource": {
+    "folder": "1j7mboM0vPXvqhC8zw1JEVlF3ptQ03Wjo",
+    "hero": {
+      "driveId": "1GS281MnY96-tJ9HT2cc8SGRWuGrVUnlF",
+      "title": "IMG_7909.JPG",
+      "width": 1478,
+      "height": 1108
+    },
+    "detail": {
+      "driveId": "1rPrzZ47QQQlRwjpjA7DGhtxpTEL3oX4a",
+      "title": "IMG_7240.PNG",
+      "width": 1179,
+      "height": 1435
+    }
+  },
+  "omissions": [
+    "営業時間はGoogle公開情報を採用。投稿の14〜22時や食べログの別時間を混ぜない。",
+    "料理L.O.は媒体間で異なるため掲載しない。",
+    "ピザ・フード価格は税条件を確認できず省略。",
+    "ランチ営業・席数・個室・子供利用条件は今回は掲載しない。",
+    "公式サイトに残る旧HotPepper J001125662はHTTP404のため、対象店舗確認済みの食べログへ予約導線を変更。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": true
+}
